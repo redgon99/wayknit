@@ -1,6 +1,8 @@
 import { useState, type FormEvent, type ReactNode } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { AuthBar } from './AuthBar';
+// 관리자 전용 스타일 — 관리자 화면 조각에만 실려 공개 페이지의 첫 CSS에서 빠진다(2026-11-23, admin.css 머리말 참고)
+import '../styles/admin.css';
 
 export type AdminPageKey =
   | 'dashboard'
